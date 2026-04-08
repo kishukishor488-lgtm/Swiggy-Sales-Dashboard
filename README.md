@@ -29,8 +29,7 @@ It provides insights into sales trends, order distribution, ratings, and regiona
 
 ## 📷 Dashboard Preview
 
-dashboard.png
-
+![Dashboard Screenshot](dashboard.png)
 ---
 
 ## 📌 Key Insights
